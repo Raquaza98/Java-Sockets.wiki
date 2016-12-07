@@ -8,7 +8,6 @@ Questo software è sviluppato allo scopo di creare un socket, che consenta la co
 
 ***
 1.Software sviluppato in linguaggio java;
-
 2.Richiesta del server al client al primo accesso per l'inserimento del nickname dell'utente per memorizzarlo;
 
 3.Il server accetta più utenti diversi sullo stesso computer;
