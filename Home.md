@@ -1,9 +1,9 @@
 # Java-Socket Wiki
 
-## Funzionalità 
-Questo software è sviluppato allo scopo di creare un socket, che consenta la comunicazione tra un client e un server;
+## Funzione
+Questo software è sviluppato allo scopo di creare un socket, che consenta la comunicazione tra un client e un server, con la possibilità di salvare l'utente nel registro del server;
 
-## Sviluppo
+## Caratteristiche
 
 1.Software sviluppato in linguaggio java;<br>
 2.Richiesta del server al client al primo accesso per l'inserimento del nickname dell'utente per memorizzarlo;<br>
