@@ -16,6 +16,7 @@ Questo software è sviluppato allo scopo di creare un programma che usando i soc
 
 -Ha una cartella 'Server' contenente i .java non compilati per la creazione del server, creazione workers e classe utente<br>
 -Ha una cartella 'Client' contenente i .java non compilati per il client e l'ascoltatore del client<br>
+-Un file README per l'uso dei componenti<br>
 
 ##Licenza
 
