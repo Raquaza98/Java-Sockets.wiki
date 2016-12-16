@@ -21,8 +21,4 @@ Questo software è sviluppato allo scopo di creare un programma che usando i soc
 ##Licenza
 
 Open source
-
-## Authors
-_Raquaza98 & Casetta_
-
  
